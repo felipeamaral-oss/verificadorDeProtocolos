@@ -1,0 +1,281 @@
+# ─────────────────────────────────────────────────────────────────────────────
+# config.yaml — PPF Advocacia · Conferir Protocolo
+# ─────────────────────────────────────────────────────────────────────────────
+
+email:
+  remetente: "legalops@ppf.adv.br"
+  senha_app: "cdfd kgsc gufs lvxt"          # Senha de App do Google (16 chars, sem espaços)
+  cc: []                          # e-mails em cópia em TODOS os disparos (opcional)
+                                  # ex: ["controladoria@ppf.adv.br"]
+
+# ─────────────────────────────────────────────────────────────────────────────
+# filtro_base
+#
+# data_corte: exclui tarefas cadastradas antes dessa data do export.
+# Reduz o tamanho do arquivo e o tempo de processamento.
+# Formato: YYYY-MM-DD
+# Deixe null para não filtrar.
+# ─────────────────────────────────────────────────────────────────────────────
+
+filtro_base:
+  data_corte: "2026-01-01"        # ignora registros cadastrados antes desta data
+
+# ─────────────────────────────────────────────────────────────────────────────
+# thamyres
+#
+# E-mail para envio do relatório diário (Parte 1 do fluxo).
+# ─────────────────────────────────────────────────────────────────────────────
+
+thamyres:
+  email: "thamyresfagundes@ppf.adv.br"   # PREENCHER com o e-mail correto
+
+# ─────────────────────────────────────────────────────────────────────────────
+# advogados
+#
+# nome:         nome exato conforme aparece no Legal One
+# email:        e-mail para disparo automático ("PREENCHER" ou null)
+# coordenador:  e-mail do coordenador da área (recebe cópia nos e-mails D e E)
+#               use null se não houver coordenador ou não quiser copiar
+# ─────────────────────────────────────────────────────────────────────────────
+
+advogados:
+
+  - nome: "AGC Advogados"
+    email: null
+    coordenador: null
+
+  - nome: "Adrielle de Farias Camilo da Hora Marquez"
+    email: null
+    coordenador: null
+
+  - nome: "Alanna Sousa Miranda Figueiredo"
+    email: null
+    coordenador: null
+
+  - nome: "Alberto Maia Carvalho"
+    email: "albertocarvalho@ppf.adv.br"
+    coordenador: null
+
+  - nome: "Alexandre de Carvalho Vicente"
+    email: null
+    coordenador: null
+
+  - nome: "Allana Costa Novais Lessa"
+    email: "allanacosta@ppf.adv.br"
+    coordenador: null
+
+  - nome: "Amâncio José Fonseca Oliveira Ulm"
+    email: null
+    coordenador: null
+
+  - nome: "Ana Flávia Ribeiro de Castro"
+    email: null
+    coordenador: null
+
+  - nome: "Andressa Moura dos Santos"
+    email: null
+    coordenador: "leonardosusart@ppf.adv.br"
+
+  - nome: "Angela Souza da Fonseca"
+    email: "angelafonseca@ppf.adv.br"
+    coordenador: null
+
+  - nome: "Angela de Oliveira Borba"
+    email: null
+    coordenador: null
+
+  - nome: "Beatriz Messias Cardoso"
+    email: "beatrizcardoso@ppf.adv.br"
+    coordenador: "paulalima@ppf.adv.br"
+
+  - nome: "Camila Pereira Santos Oliveira"
+    email: "camilaoliveira@ppf.adv.br"
+    coordenador: "leonardosusart@ppf.adv.br"
+
+  - nome: "Clarissa Neri dos Santos Borges"
+    email: "clarissaneri@ppf.adv.br"
+    coordenador: "renataalcantara@ppf.adv.br"
+
+  - nome: "Controladoria Jurídica PPF Advocacia"
+    email: null
+    coordenador: null
+
+  - nome: "Daniel Porto Freitas"
+    email: "danielporto@ppf.adv.br"
+    coordenador: "renataalcantara@ppf.adv.br"
+
+  - nome: "Diele Dos Reis Oliveira"
+    email: "dielereis@ppf.adv.br"
+    coordenador: "allanacosta@ppf.adv.br"
+
+  - nome: "Felipe Moreira Mululo"
+    email: "felipemululo@ppf.adv.br"
+    coordenador: "matheusjuca@ppf.adv.br"
+
+  - nome: "Felipe Sampaio do Amaral"
+    email: null
+    coordenador: null
+
+  - nome: "Felipe Xavier Santos"
+    email: "felipexavier@ppf.adv.br"
+    coordenador: "renataalcantara@ppf.adv.br"
+
+  - nome: "Flávia Alves dos Santos Gazar Barbalho"
+    email: "flaviagazar@ppf.adv.br"
+    coordenador: "leonardosusart@ppf.adv.br"
+
+  - nome: "Gabriel Bicalho Muniz"
+    email: "gabrielbicalho@ppf.adv.br"
+    coordenador: "angelafonseca@ppf.adv.br"
+
+  - nome: "Gabriel Felipe Santana Santos"
+    email: null
+    coordenador: "renataalcantara@ppf.adv.br"
+
+  - nome: "Gabriel Vilas Boas Alves"
+    email: null
+    coordenador: "monyapinheiro@ppf.adv.br"
+
+  - nome: "Géssica Aielin Araújo de Santana"
+    email: "gessicasantana@ppf.adv.br"
+    coordenador: "angelafonseca@ppf.adv.br"
+
+  - nome: "Imna Bitencourt Ramos Vieira"
+    email: null
+    coordenador: null
+
+  - nome: "Jade Santos Leal"
+    email: null
+    coordenador: null
+
+  - nome: "Karen Gabriely Dias Dantas"
+    email: "karendantas@ppf.adv.br"
+    coordenador: "angelafonseca@ppf.adv.br"
+
+  - nome: "Karina Goés de Moura Silva"
+    email: "karinamoura@ppf.adv.br"
+    coordenador: "angelafonseca@ppf.adv.br"
+
+  - nome: "Laís Nascimento de Andrade Brazil"
+    email: "laisandrade@ppf.adv.br"
+    coordenador: "mullergil@ppf.adv.br"
+
+  - nome: "Leonardo Valverde Susart dos Santos"
+    email: "leonardosusart@ppf.adv.br"
+    coordenador: null
+
+  - nome: "Letícia Estevão Rodrigues Cordeiro"
+    email: "leticiacordeiro@ppf.adv.br"
+    coordenador: "monyapinheiro@ppf.adv.br"
+
+  - nome: "Lis de Figueiredo Mendes Madureira"
+    email: null
+    coordenador: "renataalcantara@ppf.adv.br"
+
+  - nome: "Lucas Gabriel Sacramento de Araujo Vitoria"
+    email: null
+    coordenador: "albertocarvalho@ppf.adv.br"
+
+  - nome: "Luiz Muller dos Santos Gil"
+    email: "luizmuller@ppf.adv.br"
+    coordenador: null              # controller — não tem coordenador de área
+
+  - nome: "Luiza Almeida Vasconcelos"
+    email: null
+    coordenador: null
+
+  - nome: "Luiza Costa Lessa"
+    email: null
+    coordenador: null
+
+  - nome: "Marcelo Augusto de Almeida dos Santos Barreto"
+    email: null
+    coordenador: null
+
+  - nome: "Marcos Pires Santos de Souza"
+    email: null
+    coordenador: null
+
+  - nome: "Marcus Seixas Souza"
+    email: "marcusseixas@ppf.adv.br"
+    coordenador: null
+
+  - nome: "Maria Paula Fonseca Dantas"
+    email: "mariapauladantas@ppf.adv.br"
+    coordenador: "paulalima@ppf.adv.br"
+
+  - nome: "Marla Araújo Almeida Oliveira"
+    email: null
+    coordenador: "angelafonseca@ppf.adv.br"
+
+  - nome: "Mateus Ferreira Patello"
+    email: null
+    coordenador: null
+
+  - nome: "Matheus de Souza Jucá Gomes"
+    email: "matheusjuca@ppf.adv.br"
+    coordenador: null
+
+  - nome: "Milena do Nascimento Cruz"
+    email: null
+    coordenador: "angelafonseca@ppf.adv.br"
+
+  - nome: "Monya Pinheiro Loureiro"
+    email: "monyapinheiro@ppf.adv.br"
+    coordenador: null
+
+  - nome: "Patrícia Oliveira de Carvalho"
+    email: null
+    coordenador: null
+
+  - nome: "Paula Lima Cunha da Silva"
+    email: "paulalima@ppf.adv.br"
+    coordenador: null
+
+  - nome: "Paulo Roberto Cunha Filho"
+    email: null
+    coordenador: null
+
+  - nome: "Pedro Cardoso de Castro"
+    email: "pedrocastro@ppf.adv.br"
+    coordenador: "monyapinheiro@ppf.adv.br"
+
+  - nome: "Pedro Victor Franklin Santana de Souza"
+    email: "pedrofranklin@ppf.adv.br"
+    coordenador: "monyapinheiro@ppf.adv.br"
+
+  - nome: "Rafael Andrade Cardoso"
+    email: "rafaelandrade@ppf.adv.br"
+    coordenador: "paulalima@ppf.adv.br"
+
+  - nome: "Rafael Cavalcanti Mariano"
+    email: null
+    coordenador: null
+
+  - nome: "Rafael Fernandes Pinto Oliveira"
+    email: "rafaelfernandes@ppf.adv.br"
+    coordenador: "monyapinheiro@ppf.adv.br"
+
+  - nome: "Renata Tavares de Alcântara Heine"
+    email: "renataalcantara@ppf.adv.br"
+    coordenador: null
+
+  - nome: "Renato Moreira Kalil"
+    email: null
+    coordenador: "renataalcantara@ppf.adv.br"
+
+  - nome: "Thamyres Carvalho Fagundes"
+    email: null                   # não enviar e-mail para a própria Thamyres
+    coordenador: null
+
+  - nome: "Theonio Gomes de Freitas"
+    email: null
+    coordenador: null
+
+  - nome: "Thierry Sol Posto Viterbo"
+    email: "PREENCHER"
+    coordenador: "PREENCHER"
+
+  - nome: "Vinicius Santos Filgueiras"
+    email: "viniciusfilgueiras@ppf.adv.br"
+    coordenador: "albertocarvalho@ppf.adv.br"
